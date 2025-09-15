@@ -1,0 +1,15 @@
+server:
+  port: 8099
+# Spring 框架核心配置节点，所有 Spring 相关的配置（如数据源、MVC、模板引擎等）均在此节点下
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/goods?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull
+    username: root
+    password: root
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl #mybatisplus日志输出配置，把sql语句在控制台进行输出
+  mapper-locations: classpath:mapper/*.xml
+

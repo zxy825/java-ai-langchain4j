@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2e761902-17fa-43e1-a5e6-bb6f19c52c06" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CodeStyleSettingsInfer">
+    <option name="done" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/zxy825/java-ai-langchain4j.git",
+    "accountId": "626b93cb-da14-4cb3-8af7-a1ba22cbe43c"
+  }
+}]]></component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="$PROJECT_DIR$/../../tools/apache-maven-3.6.1" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="D:\tools\apache-maven-3.6.1\conf\settings-ali.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="32PGAy3xyNzo007CH5DHYqRWTIT" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showMembers" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.PromptTest.testSystemMessage.executor": "Run",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/java-ai-langchain6/java-ai-langchain4j",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\hw\Desktop\java-ai-langchain4j\src\main\java\cn\cdlg\ai" />
+      <recent name="C:\Users\hw\Desktop\java-ai-langchain4j\src\main\java\cn\cdlg\ai\controller" />
+      <recent name="C:\Users\hw\Desktop\java-ai-langchain4j\src\main\resources" />
+      <recent name="D:\spyx_backend\java-ai-langchain4j" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="cn.cdlg.ai" />
+      <recent name="cn.cdlg.ai.controller" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="cn.cdlg.ai.controller" />
+      <recent name="cn.cdlg.ai.mapper" />
+      <recent name="cn.cdlg.ai.model" />
+      <recent name="cn.cdlg.ai.assistant" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.PromptTest.testSystemMessage">
+    <configuration name="LLMTest.testChatMemory5" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="java-ai-langchain4j" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.cdlg.ai.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.cdlg.ai.controller" />
+      <option name="MAIN_CLASS_NAME" value="cn.cdlg.ai.controller.LLMTest" />
+      <option name="METHOD_NAME" value="testChatMemory5" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PromptTest.testSystemMessage" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="java-ai-langchain4j" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.cdlg.ai.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.cdlg.ai.controller" />
+      <option name="MAIN_CLASS_NAME" value="cn.cdlg.ai.controller.PromptTest" />
+      <option name="METHOD_NAME" value="testSystemMessage" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PromptTest.testUserInfo" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="java-ai-langchain4j" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.cdlg.ai.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.cdlg.ai.controller" />
+      <option name="MAIN_CLASS_NAME" value="cn.cdlg.ai.controller.PromptTest" />
+      <option name="METHOD_NAME" value="testUserInfo" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PromptTest.testUserMessage" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="java-ai-langchain4j" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.cdlg.ai.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.cdlg.ai.controller" />
+      <option name="MAIN_CLASS_NAME" value="cn.cdlg.ai.controller.PromptTest" />
+      <option name="METHOD_NAME" value="testUserMessage" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PromptTest.testV" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="java-ai-langchain4j" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.cdlg.ai.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.cdlg.ai.controller" />
+      <option name="MAIN_CLASS_NAME" value="cn.cdlg.ai.controller.PromptTest" />
+      <option name="METHOD_NAME" value="testV" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="JUnit.LLMTest.testChatMemory5" />
+      <item itemvalue="JUnit.PromptTest.testSystemMessage" />
+      <item itemvalue="JUnit.PromptTest.testUserMessage" />
+      <item itemvalue="JUnit.PromptTest.testV" />
+      <item itemvalue="JUnit.PromptTest.testUserInfo" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.PromptTest.testSystemMessage" />
+        <item itemvalue="JUnit.PromptTest.testUserInfo" />
+        <item itemvalue="JUnit.PromptTest.testV" />
+        <item itemvalue="JUnit.PromptTest.testUserMessage" />
+        <item itemvalue="JUnit.LLMTest.testChatMemory5" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-28b599e66164-intellij.indexing.shared.core-IU-242.23726.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-5c90d61e3bab-JavaScript-IU-242.23726.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2e761902-17fa-43e1-a5e6-bb6f19c52c06" name="Changes" comment="" />
+      <created>1757314660828</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757314660828</updated>
+      <workItem from="1757314663181" duration="8620000" />
+      <workItem from="1757339694764" duration="2058000" />
+      <workItem from="1757375895110" duration="24475000" />
+      <workItem from="1757462945000" duration="2678000" />
+      <workItem from="1757549688987" duration="12885000" />
+      <workItem from="1757563769986" duration="1054000" />
+      <workItem from="1757572031016" duration="2289000" />
+      <workItem from="1757636609761" duration="1102000" />
+      <workItem from="1757637804216" duration="4511000" />
+      <workItem from="1757642977127" duration="15892000" />
+      <workItem from="1757773264346" duration="4159000" />
+      <workItem from="1757830233910" duration="2803000" />
+      <workItem from="1757895117016" duration="2688000" />
+      <workItem from="1757919013645" duration="956000" />
+      <workItem from="1757919994469" duration="792000" />
+      <workItem from="1757920801964" duration="143000" />
+      <workItem from="1757920953558" duration="1063000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
