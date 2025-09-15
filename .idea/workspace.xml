@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2e761902-17fa-43e1-a5e6-bb6f19c52c06" name="Changes" comment="" />
+    <list default="true" id="2e761902-17fa-43e1-a5e6-bb6f19c52c06" name="Changes" comment="9月15日">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -24,6 +26,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "zxy825"
+  }
+}]]></component>
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
     "url": "https://github.com/zxy825/java-ai-langchain4j.git",
@@ -217,12 +225,25 @@
       <workItem from="1757919013645" duration="956000" />
       <workItem from="1757919994469" duration="792000" />
       <workItem from="1757920801964" duration="143000" />
-      <workItem from="1757920953558" duration="1063000" />
+      <workItem from="1757920953558" duration="1537000" />
     </task>
+    <task id="LOCAL-00001" summary="9月15日">
+      <option name="closed" value="true" />
+      <created>1757922505472</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1757922505472</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="9月15日" />
+    <option name="LAST_COMMIT_MESSAGE" value="9月15日" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
